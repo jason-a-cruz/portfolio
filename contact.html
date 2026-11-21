@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!--Jason Cruz, September 18,2026 Fall Semester-->
+        <link rel="stylesheet" href="reset.css">
+        <link rel="stylesheet" href="styles.css">
+
+        <style>
+            #contact-form-heading{
+                color: #e34234;
+                text-align: center;
+            }
+
+            .contact-intro{
+                background-color: #f4f4f4;
+                padding: 10px;
+                border-left: 4px solid #e34234;
+            }
+        </style>
+
+        <meta charset="UTF-8">
+        <title>Contact Information</title>
+    </head>
+
+    <body>
+        <header>
+            <h1>Contact Me</h1>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="page1.html">Hobbies and Interests</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="valid.html">Validation</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <article>
+
+        <h2>Send Me a Message</h2>
+
+                <p class="contact-intro">
+                    If you would like to contact me, you can use the form below to send
+                    a message.
+                </p>
+
+                <p class="contact-intro">
+                    Fill out the requested information and select the reason you are
+                    contacting me before submitting the form.
+                </p>
+
+                <figure>
+                <img src="image3.png" alt="Contact Icons Picture" title="Contact Icons Picture" >
+                <figcaption><a href="https://chatgpt.com">source</a></figcaption>
+            </figure>
+
+                <h3 id="contact-form-heading">Contact Form</h3>
+
+                <form action="#" method="post">
+                    <p>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </p>
+
+                    <p>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </p>
+
+                    <p>Preferred Contact Method:</p>
+
+                    <input type="radio" id="contact_email" name="contact_method" value="email" checked>
+                    <label for="contact_email">Email</label>
+
+                    <input type="radio" id="contact_phone" name="contact_method" value="phone">
+                    <label for="contact_phone">Phone</label>
+
+                    <input type="radio" id="contact_text" name="contact_method" value="text">
+                    <label for="contact_text">Text</label>
+
+                    <p>
+                        <label for="reason">Reason for Contact:</label>
+                        <select id="reason" name="reason">
+                            <option value="question">Question</option>
+                            <option value="school">School</option>
+                            <option value="work">Work</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="message">Message:</label>
+                    </p>
+
+                    <p>
+                        <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+                    </p>
+
+                    <p>
+                        <input type="submit" value="Submit">
+                    </p>
+                </form>
+
+            </article>
+        </main>
+
+        <footer>
+            <!--Jason Cruz, September 18,2026 Fall Semester-->
+            <p>Created by Jason Cruz.</p>
+        </footer>
+    </body>
+</html>
